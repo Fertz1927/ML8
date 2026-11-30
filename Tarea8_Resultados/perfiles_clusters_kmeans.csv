@@ -1,0 +1,5 @@
+﻿cluster_kmeans,n,orbit_type_0,orbit_type_1,mediana_semimajorAxis_km,mediana_eccentricity,mediana_meanRadius_observado_km,mediana_mass_kg,radios_imputados_KNN,ejemplos
+0,63,0,63,73548.0,0.0001,18.5,2.4e+16,33,Phobos; Deimos; Amalthea; Thebe; Adrastea; Metis; Janus; Epimetheus; Helene; Telesto; Calypso; Atlas
+1,121,0,121,21038000.0,0.267,3.0,160000000000000.0,0,Elara; Pasiphae; Sinope; Lysithea; Carme; Ananke; Leda; Callirrhoe; Themisto; Megaclite; Taygete; Chaldene
+2,33,13,20,1882700.0,0.0202,1412.3000000000002,1.3e+22,1,Moon; Io; Europa; Ganymede; Callisto; Himalia; Mimas; Enceladus; Tethys; Dione; Rhea; Titan
+3,45,44,1,428000000.0,0.0,1.5,2.4e+16,44,6 Hebe; 47171 Lempo; 762 Pulcova; 4179 Toutatis; 50000 Quaoar; 2867 Šteins; 5 Astraea; 5145 Pholus; 4769 Castalia; 624 Hektor; 216 Kleopatra; 3753 Cruithne

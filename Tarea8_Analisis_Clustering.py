@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Analisis reproducible de la Tarea 8: clustering y clasificacion de objetos del Sistema Solar.
 
-Entrada esperada: sol_objects.ods en el mismo directorio que este script.
-Dependencias: numpy, scipy, scikit-learn, matplotlib.
-No requiere pandas ni una libreria externa para leer ODS (usa el XML interno del archivo).
-"""
 from __future__ import annotations
 
 import csv
